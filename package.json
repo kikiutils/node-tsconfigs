@@ -43,6 +43,9 @@
     "test": "node ./generate.ts && node ./scripts/verify-configs.ts",
     "typecheck": "tsc --noEmit"
   },
+  "peerDependencies": {
+    "typescript": ">=6.0.0"
+  },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
     "@kikiutils/eslint-config": "^12.4.0",

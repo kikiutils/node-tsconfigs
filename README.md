@@ -37,13 +37,13 @@ Here's an example of a typical `tsconfig.json` setup:
 
 The extends path is structured as:
 
-```jsonl
+```text
 @kikiutils/tsconfigs/<module>/<target>.json
 ```
 
 For example, to use CommonJS as the module and ES2021 as the target, set:
 
-```jsonl
+```jsonc
 "extends": "@kikiutils/tsconfigs/commonjs/es2021.json"
 ```
 
@@ -52,7 +52,7 @@ For example, to use CommonJS as the module and ES2021 as the target, set:
 >
 > 🍞 If you're using the Bun runtime, simply use:
 >
-> ```jsonl
+> ```jsonc
 > "extends": "@kikiutils/tsconfigs/bun.json"
 > ```
 

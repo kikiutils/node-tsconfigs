@@ -1,27 +1,21 @@
-# {{package}}
+# @kikiutils/tsconfigs
 
 [![npm version][npm-version-src]][npm-version-href]
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
 [![Node.js][node-src]][node-href]
-[![codecov][codecov-src]][codecov-href]
 [![License][license-src]][license-href]
 
-{{One sentence: what the package provides and its main differentiator, plus any package-wide limit (e.g. "ESM only", "Node.js only").}}
+Preconfigured strict TypeScript configs, with a variant for every supported `module` and `target` combination plus Bun.
 
 - [✨ Release Notes](./CHANGELOG.md)
 
 ## Installation
 
 ```bash
-pnpm add {{package}}
+pnpm add -D @kikiutils/tsconfigs
 ```
 
-<!-- Drop this section if the package has no optional peer dependencies. -->
-## Optional Peer Dependencies
-
-| Package | Enables |
-| --- | --- |
-| `{{peer}}` | {{One line: what it adds}} |
+## Usage
 
 The base configuration is [`tsconfig.base.json`](./tsconfig.base.json).
 You can extend it directly or pick one that matches your desired `module` and `target`.
@@ -95,17 +89,14 @@ For example, to use CommonJS as the module and ES2021 as the target, set:
 [MIT License](./LICENSE)
 
 <!-- Badges -->
-[npm-version-href]: https://npmjs.com/package/{{package}}
-[npm-version-src]: https://img.shields.io/npm/v/{{package}}/latest.svg?colorA=18181b&colorB=28cf8d&style=flat
+[npm-version-href]: https://npmjs.com/package/@kikiutils/tsconfigs
+[npm-version-src]: https://img.shields.io/npm/v/@kikiutils/tsconfigs/latest.svg?colorA=18181b&colorB=28cf8d&style=flat
 
-[npm-downloads-href]: https://npmjs.com/package/{{package}}
-[npm-downloads-src]: https://img.shields.io/npm/dm/{{package}}.svg?colorA=18181b&colorB=28cf8d&style=flat
+[npm-downloads-href]: https://npmjs.com/package/@kikiutils/tsconfigs
+[npm-downloads-src]: https://img.shields.io/npm/dm/@kikiutils/tsconfigs.svg?colorA=18181b&colorB=28cf8d&style=flat
 
 [node-href]: ./package.json
-[node-src]: https://img.shields.io/node/v/{{package}}?colorA=18181b&colorB=28cf8d&style=flat
+[node-src]: https://img.shields.io/node/v/@kikiutils/tsconfigs?colorA=18181b&colorB=28cf8d&style=flat
 
-[codecov-href]: https://codecov.io/gh/{{owner}}/{{repo}}
-[codecov-src]: https://codecov.io/gh/{{owner}}/{{repo}}/graph/badge.svg
-
-[license-href]: https://github.com/{{owner}}/{{repo}}/blob/main/LICENSE
-[license-src]: https://img.shields.io/github/license/{{owner}}/{{repo}}?colorA=18181b&colorB=28cf8d&style=flat
+[license-href]: https://github.com/kikiutils/node-tsconfigs/blob/main/LICENSE
+[license-src]: https://img.shields.io/github/license/kikiutils/node-tsconfigs?colorA=18181b&colorB=28cf8d&style=flat

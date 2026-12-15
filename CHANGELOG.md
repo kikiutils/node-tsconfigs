@@ -1,5 +1,49 @@
 # Changelog
 
+## v8.0.1
+
+[compare changes](https://github.com/kikiutils/node-tsconfigs/compare/v8.0.0...v8.0.1)
+
+### 🩹 Fixes
+
+- Type parsed JSON and exports callback without any in scripts ([eb7fc35](https://github.com/kikiutils/node-tsconfigs/commit/eb7fc35))
+
+### 💅 Refactors
+
+- Tidy up `scripts/generate-package-exports.ts` ([81691a0](https://github.com/kikiutils/node-tsconfigs/commit/81691a0))
+- Simplify package export subpath handling ([3da4956](https://github.com/kikiutils/node-tsconfigs/commit/3da4956))
+
+### 📖 Documentation
+
+- Update README ([f926201](https://github.com/kikiutils/node-tsconfigs/commit/f926201))
+- Update README ([74ca8af](https://github.com/kikiutils/node-tsconfigs/commit/74ca8af))
+- Restructure README template ([225cd69](https://github.com/kikiutils/node-tsconfigs/commit/225cd69))
+- Drop codecov token from README badge template ([09df1e6](https://github.com/kikiutils/node-tsconfigs/commit/09df1e6))
+- Fill README from package template ([fc95e3e](https://github.com/kikiutils/node-tsconfigs/commit/fc95e3e))
+
+### 🏡 Chore
+
+- Exclude `@kikiutils/tsconfigs` from the minimum release age ([1c89d62](https://github.com/kikiutils/node-tsconfigs/commit/1c89d62))
+- Forbid devDependency imports in published files ([8a236af](https://github.com/kikiutils/node-tsconfigs/commit/8a236af))
+- Update vitest config ([b3dbdb3](https://github.com/kikiutils/node-tsconfigs/commit/b3dbdb3))
+- Remove eslint `--concurrency=auto` args ([ca971d9](https://github.com/kikiutils/node-tsconfigs/commit/ca971d9))
+- Update vscode settings ([aec3565](https://github.com/kikiutils/node-tsconfigs/commit/aec3565))
+- Update editorconfig ([0e1168c](https://github.com/kikiutils/node-tsconfigs/commit/0e1168c))
+- Update fam script ([205d65b](https://github.com/kikiutils/node-tsconfigs/commit/205d65b))
+- **scripts:** Unify the shell script header ([8d787db](https://github.com/kikiutils/node-tsconfigs/commit/8d787db))
+- **pnpm:** Disable workspace skills ([338b8c9](https://github.com/kikiutils/node-tsconfigs/commit/338b8c9))
+- Upgrade deps ([e95cdc2](https://github.com/kikiutils/node-tsconfigs/commit/e95cdc2))
+- Fix lint errors ([7eac92d](https://github.com/kikiutils/node-tsconfigs/commit/7eac92d))
+- Declare typescript peer dependency ([3abda59](https://github.com/kikiutils/node-tsconfigs/commit/3abda59))
+
+### ✅ Tests
+
+- Restore spies and unstub envs and globals between tests ([f9b38cc](https://github.com/kikiutils/node-tsconfigs/commit/f9b38cc))
+
+### ❤️ Contributors
+
+- Kiki-kanri
+
 ## v8.0.0
 
 [compare changes](https://github.com/kikiutils/node-tsconfigs/compare/v7.0.0...v8.0.0)

@@ -12,8 +12,7 @@ import {
     resolve,
 } from 'node:path';
 
-// Type-checks a small ESM file against every generated config so invalid module and target combinations fail here
-// instead of in consumers.
+// Type-checks a small ESM file against every generated config so invalid module and target combinations fail here instead of in consumers.
 const distPath = resolve('./dist');
 const tscPath = resolve('./node_modules/typescript/bin/tsc');
 await copyFile('./tsconfig.base.json', join(distPath, 'tsconfig.base.json'));

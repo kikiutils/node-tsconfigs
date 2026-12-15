@@ -49,7 +49,6 @@ for (const [module, moduleOptions] of objectEntries(modules)) {
     await mkdir(`./dist/${lowerCaseModule}`, { recursive: true });
     for (const target of targets) {
         const config = {
-            /* eslint-disable perfectionist/sort-objects */
             $schema: 'https://json.schemastore.org/tsconfig.json',
             extends: '../tsconfig.base.json',
             compilerOptions: {
@@ -57,7 +56,6 @@ for (const [module, moduleOptions] of objectEntries(modules)) {
                 target,
                 ...moduleOptions,
             },
-            /* eslint-enable perfectionist/sort-objects */
         };
 
         await writeFile(

@@ -6,14 +6,14 @@ import {
 
 import { objectEntries } from 'ts-extras';
 
-// Node module modes reject the base `bundler` resolution, so each one sets the resolution TypeScript requires.
-// CommonJS turns off `verbatimModuleSyntax`, which would otherwise require `import = require()` syntax.
 const modules = {
+    // Allow TypeScript to rewrite ESM imports and exports for CommonJS.
     CommonJS: { verbatimModuleSyntax: false },
     ES2015: {},
     ES2020: {},
     ES2022: {},
     ESNext: {},
+    // Node module modes reject the inherited bundler resolution.
     Node16: { moduleResolution: 'Node16' },
     Node18: { moduleResolution: 'Node16' },
     Node20: { moduleResolution: 'Node16' },

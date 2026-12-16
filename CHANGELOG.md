@@ -1,5 +1,17 @@
 # Changelog
 
+## v8.1.0
+
+[compare changes](https://github.com/kikiutils/node-tsconfigs/compare/v8.0.1...v8.1.0)
+
+### 🚀 Enhancements
+
+- Enable exactOptionalPropertyTypes in the base tsconfig ([7017777](https://github.com/kikiutils/node-tsconfigs/commit/7017777))
+
+### ❤️ Contributors
+
+- Kiki-kanri
+
 ## v8.0.1
 
 [compare changes](https://github.com/kikiutils/node-tsconfigs/compare/v8.0.0...v8.0.1)

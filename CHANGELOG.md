@@ -1,5 +1,41 @@
 # Changelog
 
+## v8.1.1
+
+[compare changes](https://github.com/kikiutils/node-tsconfigs/compare/v8.1.0...v8.1.1)
+
+### 🩹 Fixes
+
+- **generate-package-exports:** Verify exports when TMPDIR is a symlink ([b796967](https://github.com/kikiutils/node-tsconfigs/commit/b796967))
+- **upgrade-dependencies:** Match the -c flag with " $* " ([99deb48](https://github.com/kikiutils/node-tsconfigs/commit/99deb48))
+- **release:** Require a clean working tree like the template ([05e7952](https://github.com/kikiutils/node-tsconfigs/commit/05e7952))
+
+### 📖 Documentation
+
+- **readme:** Set rootDir in the example and note @types/bun for the Bun preset ([a1e1e10](https://github.com/kikiutils/node-tsconfigs/commit/a1e1e10))
+- **readme:** Trim to install and a one-line extends example ([b897ffd](https://github.com/kikiutils/node-tsconfigs/commit/b897ffd))
+
+### 📦 Build
+
+- **tsdown:** Use a glob entry so every src file becomes a subpath export ([49bedc5](https://github.com/kikiutils/node-tsconfigs/commit/49bedc5))
+
+### 🏡 Chore
+
+- Upgrade deps ([24b8eac](https://github.com/kikiutils/node-tsconfigs/commit/24b8eac))
+- Upgrade deps ([755f6ab](https://github.com/kikiutils/node-tsconfigs/commit/755f6ab))
+- **package:** Prefill author ([3cf91e7](https://github.com/kikiutils/node-tsconfigs/commit/3cf91e7))
+- Upgrade deps ([660a3a9](https://github.com/kikiutils/node-tsconfigs/commit/660a3a9))
+- **package:** Align description with the README ([dd54cb0](https://github.com/kikiutils/node-tsconfigs/commit/dd54cb0))
+- **scripts:** Align shell scripts with the template ([758125d](https://github.com/kikiutils/node-tsconfigs/commit/758125d))
+
+### ✅ Tests
+
+- Assert resolved compiler options for generated configs ([abd318b](https://github.com/kikiutils/node-tsconfigs/commit/abd318b))
+
+### ❤️ Contributors
+
+- Kiki-kanri
+
 ## v8.1.0
 
 [compare changes](https://github.com/kikiutils/node-tsconfigs/compare/v8.0.1...v8.1.0)

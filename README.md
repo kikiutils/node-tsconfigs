@@ -17,73 +17,15 @@ pnpm add -D @kikiutils/tsconfigs
 
 ## Usage
 
-The base configuration is [`tsconfig.base.json`](./tsconfig.base.json).
-You can extend it directly or pick one that matches your desired `module` and `target`.
-
-Here's an example of a typical `tsconfig.json` setup:
-
 ```json
 {
-  "extends": "@kikiutils/tsconfigs/esnext/es2024.json",
-  "compilerOptions": {
-    "declaration": true,
-    "declarationDir": "./dist",
-    "declarationMap": true,
-    "emitDeclarationOnly": true,
-    "rootDir": "./src"
-  },
-  "include": ["./src"]
+  "extends": "@kikiutils/tsconfigs/esnext/es2024.json"
 }
 ```
 
-The extends path is structured as:
+Paths follow `@kikiutils/tsconfigs/<module>/<target>.json` in lowercase, one per `module` and `target` pair in `generate.ts`. Extend `@kikiutils/tsconfigs/tsconfig.base.json` to set `module` and `target` yourself.
 
-```text
-@kikiutils/tsconfigs/<module>/<target>.json
-```
-
-For example, to use CommonJS as the module and ES2021 as the target, set:
-
-```jsonc
-"extends": "@kikiutils/tsconfigs/commonjs/es2021.json"
-```
-
-> [!NOTE]
-> All paths and file names are lowercase.
->
-> 🍞 If you're using the Bun runtime, install `@types/bun` and use:
->
-> ```jsonc
-> "extends": "@kikiutils/tsconfigs/bun.json"
-> ```
-
-### Available modules
-
-- CommonJS
-- ES2015
-- ES2020
-- ES2022
-- ESNext
-- Node16
-- Node18
-- Node20
-- NodeNext
-- Preserve
-
-### Available targets
-
-- ES2015
-- ES2016
-- ES2017
-- ES2018
-- ES2019
-- ES2020
-- ES2021
-- ES2022
-- ES2023
-- ES2024
-- ES2025
-- ESNext
+For Bun, install `@types/bun` and extend `@kikiutils/tsconfigs/bun.json`.
 
 ## License
 

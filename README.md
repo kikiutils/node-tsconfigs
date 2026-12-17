@@ -29,7 +29,8 @@ Here's an example of a typical `tsconfig.json` setup:
     "declaration": true,
     "declarationDir": "./dist",
     "declarationMap": true,
-    "emitDeclarationOnly": true
+    "emitDeclarationOnly": true,
+    "rootDir": "./src"
   },
   "include": ["./src"]
 }
@@ -50,7 +51,7 @@ For example, to use CommonJS as the module and ES2021 as the target, set:
 > [!NOTE]
 > All paths and file names are lowercase.
 >
-> 🍞 If you're using the Bun runtime, simply use:
+> 🍞 If you're using the Bun runtime, install `@types/bun` and use:
 >
 > ```jsonc
 > "extends": "@kikiutils/tsconfigs/bun.json"

@@ -2,7 +2,7 @@
   "name": "@kikiutils/tsconfigs",
   "type": "module",
   "version": "8.1.0",
-  "description": "Preconfigured TypeScript config files for stricter type checking and multi-environment support.",
+  "description": "Preconfigured strict TypeScript configs, with a variant for every supported module and target combination plus Bun.",
   "author": "kiki-kanri",
   "license": "MIT",
   "repository": {
